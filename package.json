@@ -1193,7 +1193,7 @@
     "@types/vscode": "^1.144.0",
     "@vscode/codicons": "^0.0.45",
     "@vscode/test-cli": "^0.0.15",
-    "@vscode/test-electron": "^3.1.0",
+    "@vscode/test-electron": "^4.0.0",
     "@vscode/vsce": "^4.1.0",
     "chai": "^6.3.0",
     "esbuild": "^0.28.2",
